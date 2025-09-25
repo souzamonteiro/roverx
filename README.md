@@ -1,2 +1,2 @@
-# roverx
-RoverX - An adventure on Mars
+# RoverX
+RoverX - An adventure on Mars.
